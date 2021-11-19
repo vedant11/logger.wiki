@@ -14,4 +14,5 @@ Welcome to the logger wiki!
 ## Logger
 
 - Array of Transports
-Not: Logger constructor will take input as the same for Transport and will create a default Transport
+
+Note: Logger constructor will take input as the same for Transport and will create a default Transport
